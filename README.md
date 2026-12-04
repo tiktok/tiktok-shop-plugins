@@ -21,14 +21,14 @@ tiktok-shop-plugins/
 
 ### Claude (Anthropic)
 
-| Plugin | Subdirectory | Remote MCP Server | Scope | Version |
-| --- | --- | --- | --- | --- |
-| TikTok Shop for Agency | `./claude/plugins/tiktok-shop-agency` | `https://open-api.tiktokglobalshop.com/mcp` | `all:read` (Read-Only) | v1.0.0 |
-| TikTok Shop for Seller | `./claude/plugins/tiktok-shop-seller` | `https://open-api.tiktokglobalshop.com/mcp-merchant` | `all:read` (Read-Only) | v1.0.0 |
+| Plugin | Subdirectory | Remote MCP Server | Version |
+| --- | --- | --- | --- |
+| TikTok Shop for Agency | `./claude/plugins/tiktok-shop-agency` | `https://open-api.tiktokglobalshop.com/mcp` | v1.0.0 |
+| TikTok Shop for Seller | `./claude/plugins/tiktok-shop-seller` | `https://open-api.tiktokglobalshop.com/mcp-merchant` | v1.0.0 |
 
 ## Authentication, Privacy & Support
 
-Each plugin connects over HTTPS to TikTok Shop's official remote Model Context Protocol (MCP) server and uses OAuth 2.1 user authorization (`all:read`). No credentials, secrets, or shop data are bundled in this repository.
+Each plugin connects over HTTPS to TikTok Shop's official remote Model Context Protocol (MCP) server and uses OAuth 2.1 user authorization. No credentials, secrets, or shop data are bundled in this repository.
 
 Please refer to each plugin's `README.md` for setup instructions and role-specific official policies:
 
