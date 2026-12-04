@@ -1,0 +1,20 @@
+{
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://partner.tiktokshop.com/docv2/page/6678f02fe7617302ddb59351",
+  "name": "tiktok-shop-agency",
+  "version": "1.0.0",
+  "description": "Monitor client shops, order status, inventory, and performance on TikTok Shop",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "TikTok Shop",
+    "url": "https://partner.tiktokshop.com"
+  },
+  "homepage": "https://partner.tiktokshop.com",
+  "keywords": [
+    "tiktok-shop",
+    "ecommerce",
+    "agency",
+    "partner",
+    "orders"
+  ]
+}

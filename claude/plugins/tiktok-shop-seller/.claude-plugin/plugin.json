@@ -1,0 +1,20 @@
+{
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://seller-us.tiktok.com/university/essay?knowledge_id=1590706729862967",
+  "name": "tiktok-shop-seller",
+  "version": "1.0.0",
+  "description": "Monitor products, orders, fulfillment status, and performance on TikTok Shop",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "TikTok Shop",
+    "url": "https://seller.tiktokglobalshop.com"
+  },
+  "homepage": "https://seller.tiktokglobalshop.com",
+  "keywords": [
+    "tiktok-shop",
+    "ecommerce",
+    "seller",
+    "orders",
+    "analytics"
+  ]
+}
